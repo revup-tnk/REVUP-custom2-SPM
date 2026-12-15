@@ -25,7 +25,9 @@ let package = Package(
                 .target(name: "AppLovinMediationGoogleAdapter"),
                 .target(name: "REVUPMediaMaxAdapterPangle"),
                 .target(name: "AppLovinMediationByteDanceAdapter"),
+                .target(name: "PAGAdSDK"),
             ],
+            resources: [.copy("PAGAdSDK.bundle")],
         ),
         .binaryTarget(
             name: "REVUPMediaAdManager",
@@ -78,6 +80,11 @@ let package = Package(
             name: "AppLovinMediationByteDanceAdapter",
             url: "https://artifacts.applovin.com/ios/com/applovin/mediation/bytedance-adapter/AppLovinMediationByteDanceAdapter-8.3.0.9.0.zip",
             checksum: "307ab21ea1d750b97c445b99a279b231e0210facbe988e9561783daa7344b1f3"
-        )
+        ),
+        .binaryTarget(
+            name: "PAGAdSDK",
+            url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/8.3.0.9/PAGAdSDK.xcframework.zip",
+            checksum: "fe9ae01504be641dc7c20098f95f002073f03c4a7f10b9d0a538f26126783e10"
+        ),
     ]
 )
